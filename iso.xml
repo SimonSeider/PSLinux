@@ -13,8 +13,6 @@
 		<directory_tree>
 			<file name="SYSTEM.CNF"  type="data" source="${PROJECT_SOURCE_DIR}/system.cnf" />
 			<file name="PSLINUX.EXE" type="data" source="pslinux.exe" />
-			<file name="HELLO.EXE"   type="data" source="hello.exe" />
-			<file name="README.TXT"  type="data" source="${PROJECT_SOURCE_DIR}/sdk/README.md" />
 			<dir name="BIN">
 ${ISO_BIN_ENTRIES}			</dir>
 			<dummy sectors="1024"/>
