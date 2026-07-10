@@ -1,0 +1,7 @@
+CompileFlags:
+  Add:
+    - -I/home/exil_s/.local/include/libpsn00b
+    - -I/home/exil_s/PSLinux/sdk/include
+    - --target=mipsel-none-elf
+    - -nostdinc
+  Compiler: clang

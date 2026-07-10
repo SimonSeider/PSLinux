@@ -1,0 +1,14 @@
+{
+	"version": 3,
+	"cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+	"configurePresets": [
+		{
+			"name":        "default",
+			"displayName": "PSLinux (PSn00bSDK in ~/.local)",
+			"generator":   "Ninja",
+			"binaryDir":   "${sourceDir}/build",
+			"toolchainFile": "$env{HOME}/.local/lib/libpsn00b/cmake/sdk.cmake",
+			"warnings": { "dev": false }
+		}
+	]
+}
